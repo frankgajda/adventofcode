@@ -1,0 +1,8 @@
+## Part 2
+## Part 2 - same as part 1, simply use head -3 instead of tail -3
+
+cat list_2026_day1 | sort | uniq -c | sort | head -3 | awk '{val = (val ? val * $2 : $2)} END { print val }'
+
+##
+## result is 275757876 ((509 * 894 * 606)
+##
