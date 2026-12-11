@@ -1,6 +1,6 @@
-# Part 1 - save the list of ID's in a file called "list" and run this oneliner:
+# Part 1 - save the list of ID's in a file called "list_2026_day1" and run this oneliner:
 
-cat list | sort | uniq -c | sort | tail -3 | awk '{val = (val ? val * $2 : $2)} END { print val }'
+cat list_2026_day1 | sort | uniq -c | sort | tail -3 | awk '{val = (val ? val * $2 : $2)} END { print val }'
 
 ##
 ## result is 236505828 (262 *  923 * 978)
